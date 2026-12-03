@@ -1,0 +1,8 @@
+import Mathlib
+import PEqualNP.Defs
+import PEqualNP.Library.Helpers.ReplayCol
+
+theorem PEqualNP.Outside.L_meta_132030 : (PEqualNP.MetaComplexity.HasCircuitSize 6 (fun x : Fin 6 → Bool => (3874544308736771268 : ℕ).testBit (PEqualNP.MetaComplexity.tableIndex x)) 13) := by
+  exact PEqualNP.Library.Helpers.ReplayCol.hasCircuitSize_of_colReplay
+    ⟨[⟨.and, [1, 3]⟩, ⟨.or, [0, 4]⟩, ⟨.and, [2, 5]⟩, ⟨.or, [1, 3]⟩, ⟨.not, [6]⟩, ⟨.and, [2, 9]⟩, ⟨.and, [7, 11]⟩, ⟨.or, [0, 8]⟩, ⟨.or, [1, 5]⟩, ⟨.not, [13]⟩, ⟨.and, [10, 12]⟩, ⟨.or, [15, 16]⟩, ⟨.and, [14, 17]⟩], 18⟩
+    (by decide +kernel)
